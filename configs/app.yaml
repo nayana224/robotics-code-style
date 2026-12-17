@@ -1,0 +1,20 @@
+# ==============================================================================
+# GUI Application Configuration
+# ==============================================================================
+
+window:
+  title: "Robotics AI Control Panel"
+  width: 1280
+  height: 720
+  theme: "dark"
+
+inference:
+  model_config_path: "configs/model.yaml"
+  ros_config_path: "configs/ros_topics.yaml"
+  refresh_interval_ms: 50      # 20 Hz UI update cap
+  max_queue_size: 2            # Drop stale frames to prevent UI lag
+
+visualization:
+  point_size: 2.0
+  display_frame: "base_link"
+  show_coordinate_axes: true

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Model Checkpoints & Artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+checkpoints/
+outputs/
+wandb/
+runs/
+
+# ROS 2 (colcon)
+build/
+install/
+log/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

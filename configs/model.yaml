@@ -1,0 +1,29 @@
+# ==============================================================================
+# Model & Training Configuration
+# ==============================================================================
+
+model:
+  name: "sample_net"
+  input_dim: 3          # (x, y, z) [m]
+  hidden_dim: 64
+  output_dim: 3         # (dx, dy, dz) [m]
+  num_points: 1024      # Expected N in (B, N, 3)
+
+frames:
+  input_frame: "camera_optical_frame"
+  output_frame: "base_link"
+
+training:
+  seed: 42
+  device: "cuda"        # "cuda" or "cpu"
+  batch_size: 16
+  epochs: 50
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+  num_workers: 4
+
+paths:
+  train_data_dir: "data/train"
+  val_data_dir: "data/val"
+  checkpoint_path: "checkpoints/sample_net_best.pt"
+  log_dir: "outputs/logs"
